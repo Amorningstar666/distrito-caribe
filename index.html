@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casa Boutique Distrito Caribe | Villanueva, La Guajira</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><style>text{font-family:Arial;font-size:80px;}</style><text y='0.78em'>🏝️</text></svg>">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
+    <link rel="manifest" href="assets/favicon/site.webmanifest">
+    <link rel="mask-icon" href="assets/favicon/safari-pinned-tab.svg" color="#2a9d8f">
+    <meta name="msapplication-TileColor" content="#2a9d8f">
+    <meta name="theme-color" content="#2a9d8f">
+</head>
+<body>
+    <!-- Selector de idioma -->
+    <div class="language-switcher">
+        <button class="lang-btn active" data-lang="es">ES</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+    </div>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/573001234567?text=Hola,%20me%20interesa%20hacer%20una%20reserva" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Header & Navegación -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo" data-es="Distrito Caribe" data-en="Caribbean District">Distrito Caribe</a>
+                <button class="menu-toggle" aria-label="Abrir menú">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="#inicio" class="nav-link" data-es="Inicio" data-en="Home">Inicio</a></li>
+                    <li><a href="#la-casa" class="nav-link" data-es="La Casa" data-en="The House">La Casa</a></li>
+                    <li><a href="#habitaciones" class="nav-link" data-es="Habitaciones" data-en="Rooms">Habitaciones</a></li>
+                    <li><a href="#gastronomia" class="nav-link" data-es="Gastronomía" data-en="Gastronomy">Gastronomía</a></li>
+                    <li><a href="#experiencias" class="nav-link" data-es="Vive Villanueva" data-en="Explore">Vive Villanueva</a></li>
+                    <li><a href="#galeria" class="nav-link" data-es="Galería" data-en="Gallery">Galería</a></li>
+                    <li><a href="#contacto" class="nav-link" data-es="Contacto" data-en="Contact">Contacto</a></li>
+                    <li><a href="#reservas" class="btn-reserva" data-es="Reservar" data-en="Book Now">Reservar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Sección Hero / Inicio -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title" data-es="Casa Boutique Distrito Caribe" data-en="Caribbean District Boutique House">Casa Boutique Distrito Caribe</h1>
+            <p class="hero-subtitle" data-es="Donde la tradición guajira se encuentra con el confort caribeño" data-en="Where Guajira tradition meets Caribbean comfort">Donde la tradición guajira se encuentra con el confort caribeño</p>
+            <a href="#reservas" class="hero-btn" data-es="Descubre tu estancia" data-en="Discover Your Stay">Descubre tu estancia</a>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Sección La Casa -->
+    <section id="la-casa" class="section">
+        <div class="container">
+            <h2 class="section-title" data-es="La Casa" data-en="The House">La Casa</h2>
+            <div class="casa-content">
+                <div class="casa-text">
+                    <p data-es="Ubicada en el corazón de Villanueva, La Guajira, nuestra casa boutique rescata la arquitectura tradicional de la región fusionada con un diseño contemporáneo. Cada espacio ha sido pensado para ofrecer una experiencia auténtica y relajante." data-en="Located in the heart of Villanueva, La Guajira, our boutique house rescues the traditional architecture of the region fused with contemporary design. Every space has been designed to offer an authentic and relaxing experience.">Ubicada en el corazón de Villanueva, La Guajira, nuestra casa boutique rescata la arquitectura tradicional de la región fusionada con un diseño contemporáneo. Cada espacio ha sido pensado para ofrecer una experiencia auténtica y relajante.</p>
+                    <p data-es="Rodeada de jardines tropicales y con una piscina central, Distrito Caribe es el refugio perfecto para conectar con la cultura y la naturaleza de la Guajira." data-en="Surrounded by tropical gardens and with a central pool, Distrito Caribe is the perfect refuge to connect with the culture and nature of La Guajira.">Rodeada de jardines tropicales y con una piscina central, Distrito Caribe es el refugio perfecto para conectar con la cultura y la naturaleza de la Guajira.</p>
+                </div>
+                <div class="casa-image">
+                    <!-- Aquí va tu foto de la casa -->
+                    <div class="image-placeholder" style="background-color: #E9C46A; height: 300px; border-radius: 10px; display: flex; align-items: center; justify-content: center; color: #264653; font-weight: bold;">
+                        [Imagen de la casa]
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Habitaciones -->
+    <section id="habitaciones" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title" data-es="Habitaciones & Suites" data-en="Rooms & Suites">Habitaciones & Suites</h2>
+            <p class="section-subtitle" data-es="Cada habitación cuenta una historia de La Guajira" data-en="Each room tells a story of La Guajira">Cada habitación cuenta una historia de La Guajira</p>
+            
+            <div class="habitaciones-grid">
+                <!-- Suite La Sierra -->
+                <div class="habitacion-card">
+                    <div class="habitacion-img" style="background-color: #2A9D8F; height: 200px; border-radius: 10px 10px 0 0;"></div>
+                    <div class="habitacion-info">
+                        <h3 data-es="Suite La Sierra" data-en="La Sierra Suite">Suite La Sierra</h3>
+                        <p data-es="Vistas a las montañas, tonos tierra y verde. Balcón privado con hamaca." data-en="Mountain views, earth and green tones. Private balcony with hammock.">Vistas a las montañas, tonos tierra y verde. Balcón privado con hamaca.</p>
+                        <div class="habitacion-features">
+                            <span><i class="fas fa-user-friends"></i> 2-3 personas</span>
+                            <span><i class="fas fa-wifi"></i> WiFi</span>
+                            <span><i class="fas fa-wind"></i> A/C</span>
+                        </div>
+                        <a href="#reservas" class="btn-habitacion" data-es="Reservar" data-en="Book">Reservar</a>
+                    </div>
+                </div>
+
+                <!-- Habitación El Río -->
+                <div class="habitacion-card">
+                    <div class="habitacion-img" style="background-color: #264653; height: 200px; border-radius: 10px 10px 0 0;"></div>
+                    <div class="habitacion-info">
+                        <h3 data-es="Habitación El Río" data-en="The River Room">Habitación El Río</h3>
+                        <p data-es="Inspirada en el Río Ranchería. Azules relajantes y sonidos de agua." data-en="Inspired by the Ranchería River. Relaxing blues and water sounds.">Inspirada en el Río Ranchería. Azules relajantes y sonidos de agua.</p>
+                        <div class="habitacion-features">
+                            <span><i class="fas fa-user"></i> 2 personas</span>
+                            <span><i class="fas fa-wifi"></i> WiFi</span>
+                            <span><i class="fas fa-shower"></i> Ducha tropical</span>
+                        </div>
+                        <a href="#reservas" class="btn-habitacion" data-es="Reservar" data-en="Book">Reservar</a>
+                    </div>
+                </div>
+
+                <!-- Habitación El Vallenato -->
+                <div class="habitacion-card">
+                    <div class="habitacion-img" style="background-color: #F4A261; height: 200px; border-radius: 10px 10px 0 0;"></div>
+                    <div class="habitacion-info">
+                        <h3 data-es="Habitación El Vallenato" data-en="The Vallenato Room">Habitación El Vallenato</h3>
+                        <p data-es="Decorada con acordeones y letras. Homenaje a la música de la región." data-en="Decorated with accordions and lyrics. Tribute to regional music.">Decorada con acordeones y letras. Homenaje a la música de la región.</p>
+                        <div class="habitacion-features">
+                            <span><i class="fas fa-user-friends"></i> 2-4 personas</span>
+                            <span><i class="fas fa-wifi"></i> WiFi</span>
+                            <span><i class="fas fa-music"></i> Altavoz Bluetooth</span>
+                        </div>
+                        <a href="#reservas" class="btn-habitacion" data-es="Reservar" data-en="Book">Reservar</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center" style="margin-top: 2rem;">
+                <a href="#reservas" class="btn-primary" data-es="Ver todas las habitaciones" data-en="View All Rooms">Ver todas las habitaciones</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Mapa Interactivo - Vive Villanueva -->
+    <section id="experiencias" class="section">
+        <div class="container">
+            <h2 class="section-title" data-es="Vive Villanueva" data-en="Explore Villanueva">Vive Villanueva</h2>
+            <p class="section-subtitle" data-es="Descubre la cultura y los encantos de La Guajira" data-en="Discover the culture and charms of La Guajira">Descubre la cultura y los encantos de La Guajira</p>
+            
+            <div class="mapa-container">
+                <div id="mapa-villanueva"></div>
+                <div class="mapa-leyenda">
+                    <h3 data-es="Puntos de interés" data-en="Points of Interest">Puntos de interés</h3>
+                    <ul>
+                        <li><i class="fas fa-music" style="color: #F4A261;"></i> <span data-es="Festival de la Leyenda Vallenata" data-en="Vallenato Legend Festival">Festival de la Leyenda Vallenata</span></li>
+                        <li><i class="fas fa-shopping-bag" style="color: #2A9D8F;"></i> <span data-es="Artesanías en Yotojoro" data-en="Yotojoro Crafts">Artesanías en Yotojoro</span></li>
+                        <li><i class="fas fa-water" style="color: #264653;"></i> <span data-es="Río Ranchería" data-en="Ranchería River">Río Ranchería</span></li>
+                        <li><i class="fas fa-utensils" style="color: #E9C46A;"></i> <span data-es="Gastronomía Local" data-en="Local Gastronomy">Gastronomía Local</span></li>
+                        <li><i class="fas fa-hotel" style="color: #8B4513;"></i> <span data-es="Casa Boutique Distrito Caribe" data-en="Our Location">Casa Boutique Distrito Caribe</span></li>
+                    </ul>
+                    <p class="leyenda-note" data-es="*Todos estos lugares están a corta distancia del hotel" data-en="*All these places are a short distance from the hotel">*Todos estos lugares están a corta distancia del hotel</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Reservas -->
+    <section id="reservas" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title" data-es="Reserva tu experiencia" data-en="Book Your Experience">Reserva tu experiencia</h2>
+            
+            <div class="reservas-container">
+                <div class="reservas-info">
+                    <h3 data-es="Cómo reservar" data-en="How to Book">Cómo reservar</h3>
+                    <p data-es="Para garantizar tu estadía, te ofrecemos dos opciones sencillas:" data-en="To guarantee your stay, we offer two simple options:">Para garantizar tu estadía, te ofrecemos dos opciones sencillas:</p>
+                    
+                    <div class="opcion-reserva">
+                        <div class="opcion-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="opcion-text">
+                            <h4 data-es="Vía WhatsApp" data-en="Via WhatsApp">Vía WhatsApp</h4>
+                            <p data-es="Escríbenos directamente para consultar disponibilidad y tarifas." data-en="Write to us directly to check availability and rates.">Escríbenos directamente para consultar disponibilidad y tarifas.</p>
+                            <a href="https://wa.me/573001234567?text=Hola,%20quiero%20reservar%20en%20Distrito%20Caribe" class="btn-whatsapp" target="_blank">
+                                <i class="fab fa-whatsapp"></i> <span data-es="Escribir por WhatsApp" data-en="Message on WhatsApp">Escribir por WhatsApp</span>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="opcion-reserva">
+                        <div class="opcion-icon">
+                            <i class="fab fa-google"></i>
+                        </div>
+                        <div class="opcion-text">
+                            <h4 data-es="Formulario de Reserva" data-en="Booking Form">Formulario de Reserva</h4>
+                            <p data-es="Completa nuestro formulario en Google Forms para solicitar tu reserva." data-en="Complete our Google Form to request your booking.">Completa nuestro formulario en Google Forms para solicitar tu reserva.</p>
+                            <a href="https://forms.gle/TU_FORMULARIO_AQUI" class="btn-googleform" target="_blank" data-es="Ir al formulario" data-en="Go to Form">Ir al formulario</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="calendario-placeholder">
+                    <h3 data-es="Disponibilidad" data-en="Availability">Disponibilidad</h3>
+                    <p data-es="Próximamente: Calendario en tiempo real" data-en="Coming soon: Real-time calendar">Próximamente: Calendario en tiempo real</p>
+                    <div style="background-color: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 1rem; text-align: center; height: 200px; display: flex; align-items: center; justify-content: center;">
+                        <p data-es="Enlace a Google Calendar o sistema de reservas" data-en="Link to Google Calendar or booking system">Enlace a Google Calendar o sistema de reservas</p>
+                    </div>
+                    <p class="small-note" data-es="*Puedes ver nuestra disponibilidad en tiempo real cuando implementemos el calendario" data-en="*You can view our real-time availability when we implement the calendar">*Puedes ver nuestra disponibilidad en tiempo real cuando implementemos el calendario</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- Footer -->
+    <footer class="footer">
+        <!-- Ola decorativa -->
+        <div class="wave-decoration"></div>
+        
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3 data-es="Casa Boutique Distrito Caribe" data-en="Caribbean District Boutique House">Casa Boutique Distrito Caribe</h3>
+                    <p data-es="Un refugio donde la tradición guajira se encuentra con la calidez caribeña." data-en="A refuge where Guajira tradition meets Caribbean warmth.">Un refugio donde la tradición guajira se encuentra con la calidez caribeña.</p>
+                    <p><i class="fas fa-map-pin"></i> <span data-es="Villanueva, La Guajira, Colombia" data-en="Villanueva, La Guajira, Colombia">Villanueva, La Guajira, Colombia</span></p>
+                    <p class="footer-note" data-es="#DistritoCaribe #LaGuajiraTeEspera" data-en="#CaribbeanDistrict #LaGuajiraAwaits">#DistritoCaribe #LaGuajiraTeEspera</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h3 data-es="Contacto Directo" data-en="Direct Contact">Contacto Directo</h3>
+                    <p><i class="fas fa-phone-alt"></i> +57 300 123 4567</p>
+                    <p><i class="fas fa-envelope"></i> hola@distritocaribe.com</p>
+                    <p><i class="fas fa-clock"></i> <span data-es="Check-in: 3:00 PM | Check-out: 12:00 PM" data-en="Check-in: 3:00 PM | Check-out: 12:00 PM">Check-in: 3:00 PM | Check-out: 12:00 PM</span></p>
+                    <p><i class="fas fa-swimming-pool"></i> <span data-es="Piscina disponible todo el día" data-en="Pool available all day">Piscina disponible todo el día</span></p>
+                </div>
+                
+                <div class="footer-col">
+                    <h3 data-es="Conéctate con Nosotros" data-en="Connect With Us">Conéctate con Nosotros</h3>
+                    <p data-es="Síguenos para conocer ofertas y experiencias exclusivas." data-en="Follow us for exclusive offers and experiences.">Síguenos para conocer ofertas y experiencias exclusivas.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" aria-label="Airbnb"><i class="fab fa-airbnb"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Footer Bottom - Centrado y con diseño -->
+            <div class="footer-bottom">
+                <!-- Elemento decorativo central -->
+                <div class="center-decoration">
+                    <i class="fas fa-palm-tree"></i>
+                </div>
+                
+                <p>&copy; <span id="current-year">2024</span> Casa Boutique Distrito Caribe.</p>
+                <p data-es="Todos los derechos reservados | Diseñado con ❤️ para La Guajira" data-en="All rights reserved | Designed with ❤️ for La Guajira">Todos los derechos reservados | Diseñado con ❤️ para La Guajira</p>
+                <p class="credits">
+                    <span data-es="Villanueva, Capital del Vallenato" data-en="Villanueva, Vallenato Capital">Villanueva, Capital del Vallenato</span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+    
+    <script>
+        // Año actual en el footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
